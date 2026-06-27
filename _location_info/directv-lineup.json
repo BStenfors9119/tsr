@@ -1,0 +1,3626 @@
+{
+ "provider": "DirecTV",
+ "_note": "commercial base tiers (explicit per-package membership) + Sports Pack bundle; national, no city => replicate to every DirecTV city",
+ "_source": [
+  "5120300-Commercial-Satellite-and-Stream-Channel-Lineup (eff 7/28/25), pp.1-3",
+  "DIRECTV-Sports-Pack lineup"
+ ],
+ "rows": [
+  {
+   "package": "COM Basic Plus",
+   "channel": 70
+  },
+  {
+   "package": "Business Select",
+   "channel": 70
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 70
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 70
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 70
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 70
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 72
+  },
+  {
+   "package": "Business Select",
+   "channel": 72
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 72
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 72
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 72
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 72
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 76
+  },
+  {
+   "package": "Business Select",
+   "channel": 76
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 76
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 76
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 76
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 76
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 77
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 77
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 79
+  },
+  {
+   "package": "Business Select",
+   "channel": 79
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 79
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 79
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 79
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 79
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 80
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 80
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 81
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 81
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 82
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 82
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 83
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 95
+  },
+  {
+   "package": "Business Select",
+   "channel": 95
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 95
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 95
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 95
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 95
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 200
+  },
+  {
+   "package": "Business Select",
+   "channel": 200
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 200
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 200
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 200
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 200
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 202
+  },
+  {
+   "package": "Business Select",
+   "channel": 202
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 202
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 202
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 202
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 202
+  },
+  {
+   "package": "Business Select",
+   "channel": 204
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 204
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 204
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 204
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 204
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 205
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 205
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 205
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 205
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 206
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 206
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 206
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 206
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 207
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 207
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 208
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 208
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 209
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 209
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 209
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 209
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 212
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 212
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 213
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 213
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 214
+  },
+  {
+   "package": "Business Select",
+   "channel": 214
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 214
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 214
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 214
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 214
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 215
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 215
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 216
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 216
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 217
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 217
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 218
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 218
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 219
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 219
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 219
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 219
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 221
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 221
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 226
+  },
+  {
+   "package": "Business Select",
+   "channel": 226
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 226
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 226
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 226
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 226
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 228
+  },
+  {
+   "package": "Business Select",
+   "channel": 228
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 228
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 228
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 228
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 228
+  },
+  {
+   "package": "Business Select",
+   "channel": 229
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 229
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 229
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 229
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 229
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 230
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 230
+  },
+  {
+   "package": "Business Select",
+   "channel": 231
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 231
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 231
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 231
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 231
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 232
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 232
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 233
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 233
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 233
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 233
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 235
+  },
+  {
+   "package": "Business Select",
+   "channel": 235
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 235
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 235
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 235
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 235
+  },
+  {
+   "package": "Business Select",
+   "channel": 236
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 236
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 236
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 236
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 236
+  },
+  {
+   "package": "Business Select",
+   "channel": 237
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 237
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 237
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 237
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 237
+  },
+  {
+   "package": "Business Select",
+   "channel": 238
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 238
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 238
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 238
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 238
+  },
+  {
+   "package": "Business Select",
+   "channel": 239
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 239
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 239
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 239
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 239
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 240
+  },
+  {
+   "package": "Business Select",
+   "channel": 240
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 240
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 240
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 240
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 240
+  },
+  {
+   "package": "Business Select",
+   "channel": 241
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 241
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 241
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 241
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 241
+  },
+  {
+   "package": "Business Select",
+   "channel": 242
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 242
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 242
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 242
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 242
+  },
+  {
+   "package": "Business Select",
+   "channel": 244
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 244
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 244
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 244
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 244
+  },
+  {
+   "package": "Business Select",
+   "channel": 245
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 245
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 245
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 245
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 245
+  },
+  {
+   "package": "Business Select",
+   "channel": 246
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 246
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 246
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 246
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 246
+  },
+  {
+   "package": "Business Select",
+   "channel": 247
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 247
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 247
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 247
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 247
+  },
+  {
+   "package": "Business Select",
+   "channel": 248
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 248
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 248
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 248
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 248
+  },
+  {
+   "package": "Business Select",
+   "channel": 249
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 249
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 249
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 249
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 249
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 251
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 251
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 252
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 252
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 252
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 252
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 253
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 253
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 253
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 253
+  },
+  {
+   "package": "Business Select",
+   "channel": 254
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 254
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 254
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 254
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 254
+  },
+  {
+   "package": "Business Select",
+   "channel": 256
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 256
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 256
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 256
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 256
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 258
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 258
+  },
+  {
+   "package": "Business Select",
+   "channel": 259
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 259
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 259
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 259
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 259
+  },
+  {
+   "package": "Business Select",
+   "channel": 260
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 260
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 260
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 260
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 260
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 261
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 261
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 264
+  },
+  {
+   "package": "Business Select",
+   "channel": 264
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 264
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 264
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 264
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 264
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 265
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 265
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 265
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 266
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 266
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 266
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 267
+  },
+  {
+   "package": "Business Select",
+   "channel": 267
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 267
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 267
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 267
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 267
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 269
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 269
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 269
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 269
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 271
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 271
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 271
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 272
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 272
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 273
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 273
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 273
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 273
+  },
+  {
+   "package": "Business Select",
+   "channel": 274
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 274
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 274
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 274
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 274
+  },
+  {
+   "package": "Business Select",
+   "channel": 276
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 276
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 276
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 276
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 276
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 277
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 277
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 277
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 277
+  },
+  {
+   "package": "Business Select",
+   "channel": 278
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 278
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 278
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 278
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 278
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 279
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 279
+  },
+  {
+   "package": "Business Select",
+   "channel": 280
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 280
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 280
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 280
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 280
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 281
+  },
+  {
+   "package": "Business Select",
+   "channel": 281
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 281
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 281
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 281
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 281
+  },
+  {
+   "package": "Business Select",
+   "channel": 282
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 282
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 282
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 282
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 282
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 283
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 283
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 284
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 284
+  },
+  {
+   "package": "Business Select",
+   "channel": 285
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 285
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 285
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 285
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 285
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 286
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 286
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 287
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 287
+  },
+  {
+   "package": "Business Select",
+   "channel": 288
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 288
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 288
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 288
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 288
+  },
+  {
+   "package": "Business Select",
+   "channel": 289
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 289
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 289
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 289
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 289
+  },
+  {
+   "package": "Business Select",
+   "channel": 290
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 290
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 290
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 290
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 290
+  },
+  {
+   "package": "Business Select",
+   "channel": 291
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 291
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 291
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 291
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 291
+  },
+  {
+   "package": "Business Select",
+   "channel": 292
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 292
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 292
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 292
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 292
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 293
+  },
+  {
+   "package": "Business Select",
+   "channel": 293
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 293
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 293
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 293
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 293
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 294
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 294
+  },
+  {
+   "package": "Business Select",
+   "channel": 296
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 296
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 296
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 296
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 296
+  },
+  {
+   "package": "Business Select",
+   "channel": 297
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 297
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 297
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 297
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 297
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 298
+  },
+  {
+   "package": "Business Select",
+   "channel": 298
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 298
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 298
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 298
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 298
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 299
+  },
+  {
+   "package": "Business Select",
+   "channel": 299
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 299
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 299
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 299
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 299
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 300
+  },
+  {
+   "package": "Business Select",
+   "channel": 300
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 300
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 300
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 300
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 300
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 301
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 301
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 302
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 302
+  },
+  {
+   "package": "Business Select",
+   "channel": 303
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 303
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 303
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 303
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 303
+  },
+  {
+   "package": "Business Select",
+   "channel": 304
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 304
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 304
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 304
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 304
+  },
+  {
+   "package": "Business Select",
+   "channel": 305
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 305
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 305
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 305
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 305
+  },
+  {
+   "package": "Business Select",
+   "channel": 307
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 307
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 307
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 307
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 307
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 310
+  },
+  {
+   "package": "Business Select",
+   "channel": 310
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 310
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 310
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 310
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 310
+  },
+  {
+   "package": "Business Select",
+   "channel": 311
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 311
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 311
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 311
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 311
+  },
+  {
+   "package": "Business Select",
+   "channel": 312
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 312
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 312
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 312
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 312
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 314
+  },
+  {
+   "package": "Business Select",
+   "channel": 314
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 314
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 314
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 314
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 314
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 320
+  },
+  {
+   "package": "Business Select",
+   "channel": 320
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 320
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 320
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 320
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 320
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 323
+  },
+  {
+   "package": "Business Select",
+   "channel": 323
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 323
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 323
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 323
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 323
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 325
+  },
+  {
+   "package": "Business Select",
+   "channel": 325
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 325
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 325
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 325
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 325
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 326
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 326
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 327
+  },
+  {
+   "package": "Business Select",
+   "channel": 327
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 327
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 327
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 327
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 327
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 328
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 328
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 328
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 328
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 329
+  },
+  {
+   "package": "Business Select",
+   "channel": 329
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 329
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 329
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 329
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 329
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 330
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 330
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 331
+  },
+  {
+   "package": "Business Select",
+   "channel": 331
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 331
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 331
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 331
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 331
+  },
+  {
+   "package": "Business Select",
+   "channel": 332
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 332
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 332
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 332
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 332
+  },
+  {
+   "package": "Business Select",
+   "channel": 333
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 333
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 333
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 333
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 333
+  },
+  {
+   "package": "Business Select",
+   "channel": 334
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 334
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 334
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 334
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 335
+  },
+  {
+   "package": "Business Select",
+   "channel": 335
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 335
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 335
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 335
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 335
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 336
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 336
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 336
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 338
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 338
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 338
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 338
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 339
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 339
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 340
+  },
+  {
+   "package": "Business Select",
+   "channel": 340
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 340
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 340
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 340
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 340
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 341
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 341
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 341
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 341
+  },
+  {
+   "package": "Business Select",
+   "channel": 342
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 342
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 342
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 342
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 342
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 343
+  },
+  {
+   "package": "Business Select",
+   "channel": 343
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 343
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 343
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 343
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 343
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 344
+  },
+  {
+   "package": "Business Select",
+   "channel": 344
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 344
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 344
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 344
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 344
+  },
+  {
+   "package": "Business Select",
+   "channel": 345
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 345
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 345
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 345
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 345
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 346
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 346
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 346
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 347
+  },
+  {
+   "package": "Business Select",
+   "channel": 347
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 347
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 347
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 347
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 347
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 348
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 348
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 348
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 348
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 348
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 349
+  },
+  {
+   "package": "Business Select",
+   "channel": 349
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 349
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 349
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 349
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 349
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 350
+  },
+  {
+   "package": "Business Select",
+   "channel": 350
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 350
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 350
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 350
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 350
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 351
+  },
+  {
+   "package": "Business Select",
+   "channel": 351
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 351
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 351
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 351
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 351
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 353
+  },
+  {
+   "package": "Business Select",
+   "channel": 353
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 353
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 353
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 353
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 353
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 354
+  },
+  {
+   "package": "Business Select",
+   "channel": 354
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 354
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 354
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 354
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 354
+  },
+  {
+   "package": "Business Select",
+   "channel": 355
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 355
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 355
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 355
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 355
+  },
+  {
+   "package": "Business Select",
+   "channel": 356
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 356
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 356
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 356
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 356
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 357
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 357
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 357
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 357
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 357
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 358
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 358
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 358
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 358
+  },
+  {
+   "package": "Business Select",
+   "channel": 359
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 359
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 359
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 359
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 359
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 360
+  },
+  {
+   "package": "Business Select",
+   "channel": 360
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 360
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 360
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 360
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 360
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 361
+  },
+  {
+   "package": "Business Select",
+   "channel": 361
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 361
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 361
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 361
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 361
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 362
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 362
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 362
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 362
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 363
+  },
+  {
+   "package": "Business Select",
+   "channel": 363
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 363
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 363
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 363
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 363
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 364
+  },
+  {
+   "package": "Business Select",
+   "channel": 364
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 364
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 364
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 364
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 364
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 365
+  },
+  {
+   "package": "Business Select",
+   "channel": 365
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 365
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 365
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 365
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 365
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 366
+  },
+  {
+   "package": "Business Select",
+   "channel": 366
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 366
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 366
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 366
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 366
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 367
+  },
+  {
+   "package": "Business Select",
+   "channel": 367
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 367
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 367
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 367
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 367
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 368
+  },
+  {
+   "package": "Business Select",
+   "channel": 368
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 368
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 368
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 368
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 368
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 369
+  },
+  {
+   "package": "Business Select",
+   "channel": 369
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 369
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 369
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 369
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 369
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 370
+  },
+  {
+   "package": "Business Select",
+   "channel": 370
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 370
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 370
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 370
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 370
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 371
+  },
+  {
+   "package": "Business Select",
+   "channel": 371
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 371
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 371
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 371
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 371
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 372
+  },
+  {
+   "package": "Business Select",
+   "channel": 372
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 372
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 372
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 372
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 372
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 373
+  },
+  {
+   "package": "Business Select",
+   "channel": 373
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 373
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 373
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 373
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 373
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 374
+  },
+  {
+   "package": "Business Select",
+   "channel": 374
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 374
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 374
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 374
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 374
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 375
+  },
+  {
+   "package": "Business Select",
+   "channel": 375
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 375
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 375
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 375
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 375
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 376
+  },
+  {
+   "package": "Business Select",
+   "channel": 376
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 376
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 376
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 376
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 376
+  },
+  {
+   "package": "Business Select",
+   "channel": 377
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 377
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 377
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 377
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 377
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 378
+  },
+  {
+   "package": "Business Select",
+   "channel": 378
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 378
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 378
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 378
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 378
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 379
+  },
+  {
+   "package": "Business Select",
+   "channel": 379
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 379
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 379
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 379
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 379
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 380
+  },
+  {
+   "package": "Business Select",
+   "channel": 380
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 380
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 380
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 380
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 380
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 381
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 381
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 382
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 382
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 383
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 383
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 385
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 385
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 386
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 386
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 387
+  },
+  {
+   "package": "Business Select",
+   "channel": 387
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 387
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 387
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 387
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 387
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 388
+  },
+  {
+   "package": "Business Select",
+   "channel": 388
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 388
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 388
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 388
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 388
+  },
+  {
+   "package": "Business Select",
+   "channel": 401
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 401
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 402
+  },
+  {
+   "package": "Business Select",
+   "channel": 402
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 402
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 402
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 402
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 402
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 404
+  },
+  {
+   "package": "Business Select",
+   "channel": 404
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 404
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 404
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 404
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 404
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 408
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 410
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 410
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 411
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 447
+  },
+  {
+   "package": "Business Select",
+   "channel": 447
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 447
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 447
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 447
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 447
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 448
+  },
+  {
+   "package": "Business Select",
+   "channel": 448
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 448
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 448
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 448
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 448
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 457
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 461
+  },
+  {
+   "package": "Business Select",
+   "channel": 461
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 461
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 461
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 461
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 461
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 463
+  },
+  {
+   "package": "Business Select",
+   "channel": 463
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 463
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 463
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 463
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 463
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 563
+  },
+  {
+   "package": "Business Select",
+   "channel": 563
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 563
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 563
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 563
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 563
+  },
+  {
+   "package": "Business Select",
+   "channel": 565
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 565
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 565
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 573
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 573
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 600
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 600
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 600
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 600
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 602
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 602
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 603
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 603
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 603
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 603
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 604
+  },
+  {
+   "package": "Business Select",
+   "channel": 604
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 604
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 604
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 604
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 604
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 605
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 605
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 606
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 618
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 618
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 623
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 628
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 630
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 631
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 634
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 635
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 639
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 640
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 642
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 646
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 649
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 653
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 654
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 659
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 660
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 661
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 662
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 663
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 664
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 665
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 668
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 669
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 671
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 674
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 674
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 675
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 676
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 677
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 681
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 683
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 686
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 687
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 690
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 691
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 692
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 693
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 694
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 696
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 698
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 1967
+  },
+  {
+   "package": "Business Select",
+   "channel": 1967
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 1967
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 1967
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 1967
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 1967
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 2049
+  },
+  {
+   "package": "Business Select",
+   "channel": 2049
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 2049
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 2049
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 2049
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 2049
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 9527
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 9527
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 9528
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 9528
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 9528
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 9528
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 9550
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 9550
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 9550
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 9550
+  },
+  {
+   "package": "COM Basic Plus",
+   "channel": 9581
+  },
+  {
+   "package": "Business Select",
+   "channel": 9581
+  },
+  {
+   "package": "Business Entertainment",
+   "channel": 9581
+  },
+  {
+   "package": "Business Xtra",
+   "channel": 9581
+  },
+  {
+   "package": "Commercial Entertainment",
+   "channel": 9581
+  },
+  {
+   "package": "Commercial Xtra",
+   "channel": 9581
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 207
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 208
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 211
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 212
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 213
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 215
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 216
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 217
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 218
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 221
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 464
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 602
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 605
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 606
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 610
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 611
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 612
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 618
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 623
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 625
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 626
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 668
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 686
+  },
+  {
+   "package": "Sports Pack",
+   "channel": 719
+  }
+ ]
+}

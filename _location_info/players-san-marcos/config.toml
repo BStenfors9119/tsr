@@ -1,0 +1,36 @@
+[tsr_config]
+version = ""
+hdmi_commands_file = ""
+installed = false
+cert = ""
+remote_used = "DirecTV"
+signals_sent = [
+    "1",
+    "2",
+    "3",
+]
+client_name = ""
+location_name = ""
+provider_remote_codes_file = "ir-dtv"
+default_input = ""
+tv_brand_id = 1
+tsr_receiver_input = ""
+
+
+[beam_config]
+sound = false
+sync_delay = 750
+buffer_delay = 50
+file_caching = 20000
+
+[assignment]
+channel = ""
+event = ""
+prism_beam_active = false
+
+[registration]
+active = 1
+location_id = 9
+name = ""
+sn = ""
+url = ""

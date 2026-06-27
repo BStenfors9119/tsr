@@ -1,0 +1,16 @@
+# git submodules
+admin/
+backend/
+cloud/
+mobile/
+mobile-social/
+notifier/
+prism/
+pwa/
+receiver/
+www/
+
+.www-backup
+.idea/
+
+package-lock.json

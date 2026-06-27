@@ -1,0 +1,4 @@
+# Database dumps may contain production data and/or credentials.
+# Never commit them — keep the directory, ignore its contents.
+*
+!.gitignore

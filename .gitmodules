@@ -1,0 +1,30 @@
+[submodule "mobile"]
+	path = mobile
+	url = git@github.com:BStenfors9119/tsr-mobile.git
+[submodule "cloud"]
+	path = cloud
+	url = git@github.com:BStenfors9119/tsr-cloud.git
+[submodule "receiver"]
+	path = receiver
+	url = git@github.com:BStenfors9119/rustic-tsr.git
+[submodule "www"]
+    path = www
+    url = git@github.com:BStenfors9119/tsr-www.git
+[submodule "pwa"]
+    path = pwa
+    url = git@github.com:BStenfors9119/tsr-pwa.git
+[submodule "backend"]
+	path = backend
+	url = git@github.com:BStenfors9119/tsr-back-end.git
+[submodule "prism"]
+	path = prism
+	url = git@github.com:BStenfors9119/prism.git
+[submodule "admin"]
+	path = admin
+	url = git@github.com:BStenfors9119/sp-admin-site.git
+[submodule "mobile-social"]
+	path = mobile-social
+	url = git@github.com:BStenfors9119/tsr-mobile-social.git
+[submodule "notifier"]
+	path = notifier
+	url = git@github.com:BStenfors9119/tsr-notifier.git
